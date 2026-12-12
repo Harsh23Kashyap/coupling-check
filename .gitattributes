@@ -1,3 +1,5 @@
 inputs/*.npz -text
 results/*.npz -text
 results/neural/*.npz -text
+website/fonts/**/OFL.txt -text
+website/*.gz -text

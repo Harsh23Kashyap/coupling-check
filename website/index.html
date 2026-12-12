@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="A controlled investigation of marginal fit, joint dependence and private mean-embedding synthesis."
+    />
+    <title>Coupling Check — beyond matching columns</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#desk">Skip to experiment</a>
+    <header>
+      <a class="brand" href="#"
+        >Coupling<span>Check</span
+        ><svg viewBox="0 0 32 32" aria-hidden="true">
+          <path
+            d="M3 8h26M3 16h26M3 24h26M8 3v26M16 3v26M24 3v26"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.5"
+          />
+          <circle cx="8" cy="8" r="3" fill="currentColor" />
+          <circle cx="24" cy="24" r="3" fill="currentColor" /></svg
+      ></a>
+      <nav aria-label="Main">
+        <a href="#desk">Experiment</a><a href="#study">Methods & limits</a
+        ><a href="https://github.com/Harsh23Kashyap/coupling-check">Code ↗</a>
+      </nav>
+    </header>
+    <main>
+      <section class="opening">
+        <div>
+          <p class="eyebrow">A PUBLIC, AUTHORED SIMULATION / DP-MERF STUDY</p>
+          <h1>The columns match.<br />Do the <em>relationships?</em></h1>
+          <p class="intro">
+            Matching each column does not identify how the columns fit together.
+            I tested whether interaction features could recover that missing
+            structure.
+          </p>
+          <a class="primary-link" href="#desk"
+            >Ask a joint question <span aria-hidden="true">↘</span></a
+          >
+        </div>
+        <aside>
+          <p class="eyebrow">REGISTERED PRIMARY COMPARISON</p>
+          <div class="result">
+            <strong>−0.112</strong
+            ><span>mean TV difference<br />product − additive</span>
+          </div>
+          <div id="primary-plot"></div>
+          <p>
+            Product features had lower error in all eight paired seeds. The
+            simulation-bootstrap interval is −0.159 to −0.069.
+          </p>
+          <p class="fine">
+            A known-support histogram had lower error still: mean TV 0.162
+            versus 0.328 for product features. One authored distribution family;
+            no general real-data gain claim.
+          </p>
+        </aside>
+      </section>
+      <section id="desk" class="desk" tabindex="-1">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">01 / RECONSTRUCT, THEN ASK</p>
+            <h2>A joint-data check.</h2>
+          </div>
+          <p>32 public states. Same marginals.<br />Different relationships.</p>
+        </div>
+        <p id="loading" role="status">Loading the saved reconstructions…</p>
+        <div id="error" role="alert" hidden>
+          <p>
+            Saved evidence is unavailable. No example results have been
+            substituted.
+          </p>
+          <button id="retry">Retry evidence</button>
+        </div>
+        <div id="workspace" hidden>
+          <div class="filters">
+            <label
+              >Training rows<select id="n">
+                <option>128</option>
+                <option selected>512</option>
+                <option>2048</option>
+              </select></label
+            ><label
+              >Authored coupling<select id="rho">
+                <option value="-0.8">−0.8 · opposite</option>
+                <option value="0">0 · independent</option>
+                <option value="0.8" selected>+0.8 · aligned</option>
+              </select></label
+            ><label
+              >Nominal ε per mechanism<select id="epsilon">
+                <option value="0.3">0.3</option>
+                <option value="1" selected>1</option>
+                <option value="none">∞ · no added noise</option>
+              </select></label
+            ><label
+              >Seed<select id="seed">
+                <option>0</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6</option>
+                <option>7</option>
+              </select></label
+            >
+          </div>
+          <p class="budget-note">
+            δ = 10⁻⁶. These are public simulated records and individually
+            calibrated mechanisms. Publishing all seeds and raw values is not
+            one confidential-data release.
+          </p>
+          <fieldset class="methods">
+            <legend>Reconstruction method</legend>
+            <div id="methods">
+              <button data-method="additive" aria-pressed="false">
+                <b>Additive</b><span>Numeric + categorical marginals</span
+                ><small id="tv-additive"></small></button
+              ><button data-method="product" aria-pressed="true">
+                <b>Product</b><span>Explicit joint features</span
+                ><small id="tv-product"></small></button
+              ><button data-method="mixed" aria-pressed="false">
+                <b>Mixed</b><span>Half additive, half product</span
+                ><small id="tv-mixed"></small></button
+              ><button data-method="histogram" aria-pressed="false">
+                <b>Histogram</b><span>Strong known-domain control</span
+                ><small id="tv-histogram"></small>
+              </button>
+            </div>
+          </fieldset>
+          <div class="population-head">
+            <h3>Where does the probability go?</h3>
+            <div class="playback">
+              <button id="previous" aria-label="Previous seed">←</button
+              ><button id="play">Play seeds</button
+              ><button id="next" aria-label="Next seed">→</button
+              ><span id="seed-readout"></span>
+            </div>
+          </div>
+          <p id="condition" class="fine" aria-live="polite"></p>
+          <div class="mass-grid">
+            <div>
+              <div class="mass-title">
+                <h4>True population</h4>
+                <span>Known authored distribution</span>
+              </div>
+              <div id="truth"></div>
+            </div>
+            <div>
+              <div class="mass-title">
+                <h4 id="estimate-name">Product reconstruction</h4>
+                <span id="solver"></span>
+              </div>
+              <div id="estimate"></div>
+            </div>
+          </div>
+          <div class="mass-legend">
+            <span>Category 0</span><i class="blue" aria-hidden="true"></i
+            ><span>Category 1</span><i aria-hidden="true"></i
+            ><span
+              >Darker = more mass · shared 0–12% scale, saturated above
+              12%</span
+            ><span>Rows: numeric x₂ · columns: numeric x₁</span>
+          </div>
+          <div class="query-desk">
+            <div>
+              <p class="eyebrow">TRY A QUERY</p>
+              <h3>Would this synthetic data<br />give the same answer?</h3>
+              <fieldset>
+                <legend>Query event</legend>
+                <div id="queries">
+                  <button data-query="same" aria-pressed="true">
+                    Same-side coordinates & category 1</button
+                  ><button data-query="upper" aria-pressed="false">
+                    Upper-right quadrant & category 1</button
+                  ><button data-query="marginal" aria-pressed="false">
+                    Category 1 · marginal control
+                  </button>
+                </div>
+              </fieldset>
+              <p id="query-explanation" class="fine"></p>
+            </div>
+            <div class="query-answer" aria-live="polite">
+              <dl id="query-values"></dl>
+              <div id="query-bars"></div>
+              <p class="fine">
+                Exact sum over the 32-state population and saved reconstruction.
+                This does not estimate an outside population.
+              </p>
+            </div>
+          </div>
+          <div class="metrics-row">
+            <p class="fine">
+              Total variation (TV): 0 means identical distributions; 1 means
+              disjoint mass. Lower is better.
+            </p>
+            <dl id="metrics"></dl>
+            <p id="method-limit" class="fine"></p>
+          </div>
+          <div class="review-row">
+            <div>
+              <h3>Keep an observation</h3>
+              <label for="note">Your note for this condition</label
+              ><textarea
+                id="note"
+                maxlength="3000"
+                rows="3"
+                placeholder="Which joint question would matter in an application?"
+              ></textarea>
+              <div class="actions">
+                <button id="save">Save note</button
+                ><button id="clear">Clear</button
+                ><button id="undo" disabled>Undo clear</button
+                ><button id="export" class="primary">
+                  Export query review ↓
+                </button>
+              </div>
+              <p id="note-status" role="status"></p>
+            </div>
+            <div class="numeric-callout">
+              <p class="eyebrow">INSPECT THE EVIDENCE</p>
+              <h3>Every cell.<br />Every method.</h3>
+              <p>
+                Read all 32 probability states and the controls without relying
+                on color.
+              </p>
+              <button id="numbers">Open numeric evidence ↗</button>
+            </div>
+          </div>
+          <details class="neural">
+            <summary>What happened with an actual neural generator?</summary>
+            <p>
+              The separate adapted-network check has eight seeds × three
+              methods, using the primary n = 512 / coupling +0.8 / ε1 condition
+              only. It is not the source architecture. All 600 training steps
+              and the final checkpoint are retained; numeric outputs are snapped
+              to the public grid for evaluation.
+            </p>
+            <button id="load-neural">Load the neural-check condition</button>
+            <div id="neural-result"></div>
+          </details>
+        </div>
+      </section>
+      <section id="study" class="study">
+        <p class="eyebrow">02 / THE REPRESENTATION QUESTION</p>
+        <h2>A good marginal fit<br />can leave a joint question open.</h2>
+        <div class="study-grid">
+          <p>
+            DP-MERF releases a noisy random-feature mean embedding, then fits a
+            generator from that statistic. For heterogeneous inputs, the
+            additive representation combines numeric and categorical blocks. Its
+            expectation alone cannot distinguish different couplings with
+            identical marginals.
+          </p>
+          <p>
+            This study makes that ambiguity explicit and tests product and mixed
+            representations under matched dimensions and sensitivity bounds.
+            Product kernels are established techniques. The extension here is
+            the controlled comparison and an application that checks joint
+            queries, not a new kernel theorem.
+          </p>
+        </div>
+        <details>
+          <summary>Read the primary result and strong controls</summary>
+          <p>
+            At n = 512, coupling +0.8 and nominal ε = 1, product minus additive
+            TV averages −0.11168 across eight paired seeds, with 95%
+            seed-bootstrap interval [−0.15910,−0.06923] and exact sign-flip p =
+            0.0078125. The histogram control averages 0.16166 TV, product
+            0.32830, mixed 0.35439 and additive 0.43997. The histogram has 32
+            known bins and tighter sensitivity, unlike the 128-coordinate RFF
+            methods.
+          </p>
+          <p>
+            The population is authored to have identical marginals and different
+            relationships. This is a mechanism diagnostic, not representative
+            evidence across real datasets. A generator may express a coupling
+            even when the additive statistic does not uniquely identify it.
+          </p>
+          <p>
+            <a
+              href="https://github.com/Harsh23Kashyap/coupling-check/blob/main/PROTOCOL.md"
+              >Frozen protocol</a
+            >
+            ·
+            <a
+              href="https://github.com/Harsh23Kashyap/coupling-check/blob/main/FINDINGS.md"
+              >First findings</a
+            >
+          </p>
+        </details>
+        <details>
+          <summary>Privacy, normalization and modeling boundaries</summary>
+          <p>
+            All three RFF maps have 128 coordinates and unit norm on this public
+            domain, with a common conservative replacement sensitivity 2/n. The
+            additive map uses a documented normalization of the source-style
+            concatenation. The single-mechanism noise uses a classical
+            sufficient Gaussian calibration, not optimized RDP accounting. The
+            histogram uses sensitivity √2/n.
+          </p>
+          <p>
+            Raw means, deterministic seeds and all variants are public because
+            the records are authored simulations. This collection does not have
+            one ε guarantee and does not protect a real confidential dataset.
+            Public support, fixed preprocessing, shared paired noise, a small
+            ridge and exact-domain reconstruction differ from the paper’s full
+            training setting. No source privacy-accountant or full benchmark
+            reproduction is claimed.
+          </p>
+        </details>
+        <details>
+          <summary>Validation, all comparisons and source reading</summary>
+          <p>
+            The frozen independent checker reconstructs feature maps, samples,
+            Gaussian scaling, exact metrics and convex optimality. It checks 864
+            finite-method records, 72 population pairs and all 24 saved neural
+            sample distributions. A separate NumPy forward check verifies saved
+            neural weights. Neither check independently retrains the models.
+          </p>
+          <div id="secondary"></div>
+          <p>
+            <a href="https://proceedings.mlr.press/v130/harder21a.html"
+              >DP-MERF — AISTATS2021</a
+            >
+            ·
+            <a
+              href="https://proceedings.mlr.press/v130/harder21a/harder21a-supp.pdf"
+              >Supplement</a
+            >
+            ·
+            <a href="https://github.com/ParkLabML/DP-MERF"
+              >Original implementation</a
+            >
+            ·
+            <a
+              href="https://github.com/Harsh23Kashyap/coupling-check/blob/main/PAPER_NOTES.md"
+              >Reading notes and coverage</a
+            >
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      <span>Harsh Kashyap · Coupling Check</span
+      ><a href="https://github.com/Harsh23Kashyap/coupling-check"
+        >Saved results, code & provenance ↗</a
+      >
+    </footer>
+    <dialog id="numeric" aria-labelledby="numeric-title">
+      <div class="dialog-head">
+        <h2 id="numeric-title">Numeric evidence</h2>
+        <button id="close">Close</button>
+      </div>
+      <p id="numeric-condition"></p>
+      <div id="numeric-body"></div>
+    </dialog>
+    <script type="module" src="app.mjs"></script>
+  </body>
+</html>

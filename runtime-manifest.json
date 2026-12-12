@@ -1,0 +1,18 @@
+{
+  "website/app.mjs": "ac4d28afc62bba73d3fb46a73497689ab766c00c8cfd5c88e5b93733e4f6c812",
+  "website/engine.mjs": "a6e2a66819da5f8b90c08edb31db3b3d4065a920e864bc18c8fa9afe9cca2339",
+  "website/evidence.json": "b1f798b013dfaa9c56f3d8d4b2659c499cfc0576c72f5528140471c79fa0ab85",
+  "website/evidence.json.gz": "aca3c0ade2f6b65e55ac0ca2d1e988c336f4e5a488765375d48409c354345472",
+  "website/fonts/bodoni-moda/OFL.txt": "931dfe2e0cd3c9443295f5c1d754b8a8403bf060df50c1d5900267ade83d0046",
+  "website/fonts/bodoni-moda/SOURCE.txt": "5aaeb7a134a3606321ac799da710826dcce2490eb632022a9af2bb6323441e19",
+  "website/fonts/bodoni-moda/bodoni-moda-italic-400-900-latin.woff2": "3fac62d55a70c44bce64ff97db280b6b1c346575ea4c26c99b40eaf2367511b5",
+  "website/fonts/bodoni-moda/bodoni-moda-normal-400-900-latin.woff2": "fe710b15e2acd1f30159cec96b10c3455a32d27104c29d4027c5465d81fc11fe",
+  "website/fonts/bodoni-moda/font-face.css": "790a4801bdffc4a5cd1700aed35c9bb472695ba8507440ea6c41d5738b3032da",
+  "website/fonts/chivo/OFL.txt": "c9b69fa18c372df2b187b49efc57b1ea643b86a938e5af32f6b5a7af1017c891",
+  "website/fonts/chivo/SOURCE.txt": "8d41537086dfd394f4b76b6b238680fb298a18c3c21122885e744e6fb5f08810",
+  "website/fonts/chivo/chivo-italic-100-900-latin.woff2": "aa6327d94b61594d916c48c488d48b30b6aef3ebeb73aa4bd579825ad8c5e84f",
+  "website/fonts/chivo/chivo-normal-100-900-latin.woff2": "4b1f32027ce991997893f63a6b3bfd6ed887f1628b7baa2d3390d86bc67f6e28",
+  "website/fonts/chivo/font-face.css": "9daaa6dc8e64ae98c445c42ce42af490783b549b15c73783b74c4c954a9e0013",
+  "website/index.html": "abe8cd8c620a39f9a6e1635b29a212a01e85614c092a2eb28ccba2f58bb10033",
+  "website/style.css": "18d5d220e41fc11777ca2c3f8b7ab0261cb21bb55cdb98e81b121b201dea60cd"
+}

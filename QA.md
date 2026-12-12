@@ -16,3 +16,5 @@ Initial axe4.11.0 pass found five low-contrast text nodes in the query panel (4.
 Spoken screen reader, browser200% zoom, exhaustive SVG contrast, OS reduced-motion emulation and a user study have not been performed. A numeric alternative is available for plots. Performance scores are not claimed without an actual report. Local checks are distinct from successful CI, actual artifact equality and fresh hosted behavior.
 
 The first hosted load visibly gained primary-plot height after evidence arrived. The follow-up reserves its actual SVG aspect ratio before loading; scientific outputs and application logic are unchanged.
+
+A same-tab hosted reload retained an older cached stylesheet (computed primary-plot aspect ratio auto) despite current served-byte proof. The stylesheet link now has a version query so returning browsers receive the new plot-space rule. Final rendered verification follows that release.

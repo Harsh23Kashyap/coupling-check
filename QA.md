@@ -14,3 +14,5 @@
 Initial axe4.11.0 pass found five low-contrast text nodes in the query panel (4.4:1 on its tinted surface). Secondary text was darkened. A redundant generic chart-container label was removed. First findings retained privately. After repair: zero violations in the tested default state (28 passes, 51 contrast nodes incomplete); named numeric dialog zero violations and no incompletes (19 passes). Skip-link focus and Space method activation checked.
 
 Spoken screen reader, browser200% zoom, exhaustive SVG contrast, OS reduced-motion emulation and a user study have not been performed. A numeric alternative is available for plots. Performance scores are not claimed without an actual report. Local checks are distinct from successful CI, actual artifact equality and fresh hosted behavior.
+
+The first hosted load visibly gained primary-plot height after evidence arrived. The follow-up reserves its actual SVG aspect ratio before loading; scientific outputs and application logic are unchanged.

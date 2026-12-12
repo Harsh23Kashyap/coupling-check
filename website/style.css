@@ -815,3 +815,5 @@ caption {
 .metrics-row > p:first-child {
   margin-bottom: 18px;
 }
+
+#primary-plot { aspect-ratio: 390 / 135; }

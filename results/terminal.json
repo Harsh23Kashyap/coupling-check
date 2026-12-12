@@ -1,0 +1,17 @@
+{
+  "state": "complete",
+  "finite_groups": 216,
+  "finite_rff_optimizations": 648,
+  "finite_solver_failures": 0,
+  "neural_attempts": 24,
+  "elapsed_seconds": 9.171433791998425,
+  "environment": {
+    "python": "3.11.14",
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "torch": "2.15.0",
+    "neural_device": "cpu_float32_one_thread"
+  },
+  "scope": "Public authored simulations; not a confidential-data release or full paper benchmark."
+}

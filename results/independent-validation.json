@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "finite_group_count": 216,
+  "finite_method_metric_records": 864,
+  "exact_population_pairs": 72,
+  "max_convex_frank_wolfe_gap": 8.131480522290124e-07,
+  "solver_failure_flags": [],
+  "neural_complete": 24,
+  "neural_failed": [],
+  "scope": "Independent feature arithmetic, sampled cohorts, mechanisms, simplex/convex optimality and saved-sample metrics; no independent neural retraining."
+}

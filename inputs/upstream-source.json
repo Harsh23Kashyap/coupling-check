@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/ParkLabML/DP-MERF",
+  "commit": "e4ae72dfba3941dec2ae3ffa7025afedeeb858cd",
+  "license": "MIT Park Lab ML2023",
+  "source_function": "code_tab/single_generator_priv_all.py::RFF_Gauss",
+  "function_file_sha256": "c9e4a47da62cb9e16d206aebb63e01b6958d39f781edbdb6f14b0f1598547dac",
+  "main_pdf_sha256": "c638ad9565184558654b6221ae55a6f29577bfefc5bb047bebd709a46525a6ee",
+  "supplement_pdf_sha256": "60bfeb608d4ec05b69db8668aefa4f06bfc4be2b87080b7caafcf5c26ec29c4e"
+}

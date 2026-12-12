@@ -1,0 +1,3 @@
+inputs/*.npz -text
+results/*.npz -text
+results/neural/*.npz -text

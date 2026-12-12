@@ -1,0 +1,18 @@
+{
+  "state": "before_registered_fit_and_generator_outputs",
+  "sha256": {
+    "PROTOCOL.md": "b60852b498fbc3a8738c42f19c7f82674ed7b5a63ec87d8c94d46ba2e973c512",
+    "PAPER_NOTES.md": "78f2a36d78e7c34d3a9fc0a8ad62a1c3b4d97439d6dd9e7bf10d5502aa60eefe",
+    "requirements.txt": "656eaeb51b6b8423fbfec74fed2868b55324f9142122eb005a7e15e677c90141",
+    "study/analyze.py": "91ca5aea5dc5056e90e9a0305bc3091ffa272f3968ee383b571b1f9fc43342be",
+    "study/check.py": "290b408e2015aa35ed293a5cff1d650cf9c56bfd746ef8f3a820b4a20368645b",
+    "study/core.py": "47b3c3f5563a8879d35e03995ac3c2f623f19eaaf68f1ad19399fd56e91ed216",
+    "study/neural.py": "8aecb92bd774f49a69931e2c0c20f06c37a4cf8bd997ae0929f1a9e5cfcea8df",
+    "study/prepare.py": "d2d6f581cb6f641ac77aa56e10073af55002b47c5490291791979c39466e7a33",
+    "study/run.py": "fdfa4693114c6490fac34ab2bf1282257244f091a7d0bec21495055ab1a3e453",
+    "study/source_check.py": "2ef8c6db828427033d8c35ce5e0d69b131e03201d7600a402da9c76184c9ac62",
+    "inputs/cohort-manifest.json": "00190c06eba4f81fbd8541e4d76b16efadf0346bb05a13f42591a8fb33c548e9",
+    "inputs/public-domain.npz": "92914391196d930d41eb5edb96dacc97c934eb2fa08688268ad0e426ae18d3d1",
+    "inputs/upstream-source.json": "6b04470298b2dbf88417bd1d509e4feb2d934dbc30d1f18de5d8644a00868aff"
+  }
+}

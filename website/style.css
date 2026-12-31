@@ -817,3 +817,26 @@ caption {
 }
 
 #primary-plot { aspect-ratio: 390 / 135; }
+
+@media (max-width: 700px) {
+  nav, .brand { flex-wrap: wrap; }
+  .opening { grid-template-columns: minmax(0, 1fr); }
+  h1, h2, h3, .intro { overflow-wrap: anywhere; }
+  select { min-width: 0; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+}
+
+@media (max-width: 700px) {
+  .query-desk { grid-template-columns: minmax(0, 1fr); }
+  .query-desk > *, #workspace > * { min-width: 0; }
+  .methods button, .queries button, .result { min-width: 0; overflow-wrap: anywhere; }
+}
+
+@media (max-width: 400px) {
+  .query-answer dl { grid-template-columns: minmax(0, 1fr); }
+  .query-answer dd { overflow-wrap: anywhere; }
+}
+
+@media (max-width: 400px) {
+  #metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #metrics > div { min-width: 0; overflow-wrap: anywhere; }
+}
